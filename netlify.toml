@@ -1,0 +1,13 @@
+[build]
+  publish = "mi-portafolio"
+  command = "python3 scripts/check_portfolio.py mi-portafolio"
+
+[[redirects]]
+  from = "/mi-portafolio"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/mi-portafolio/*"
+  to = "/:splat"
+  status = 301
