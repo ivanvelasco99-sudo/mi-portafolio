@@ -25,10 +25,14 @@
         .logo{ display: flex; align-items: center; gap: 10px; }
         h1{ font-size: 22px; }
         .nav-links{ display: flex; gap: 40px; }
-        .link-about, .link-project, .link-contact{
+        .link-about, .link-skills, .link-project, .link-contact{
             text-decoration: none; color: white; opacity: 0.8; transition: 0.2s;
         }
-        .link-about:hover, .link-project:hover, .link-contact:hover{ opacity: 1; }
+        .link-about:hover, .link-skills:hover, .link-project:hover, .link-contact:hover{ opacity: 1; }
+
+        span{
+            font-weight: bold;
+        }
 
         .hero-section{
             padding: 80px 40px;
@@ -51,7 +55,26 @@
         .hero-text p{ opacity: 0.8; font-size: 18px; }
 
         
-        section{ padding: 80px 40px; }
+        section{ 
+            padding: 80px 40px; 
+        }
+
+        .btn-descarga{
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: #0b57d0;
+            color: lightgray;
+            opacity: 0.8;
+            text-decoration: none;
+            border-radius: 6px;
+            font-family: sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .btn-descarga:hover{
+            background-color: #0842a0;
+            opacity: 1;
+        }
 
         
         .projects-grid{
@@ -134,9 +157,11 @@
             <h1>Ivan Velasco dev</h1>
         </div>       
         <nav class="nav-links">
-            <a href="#about-me" class="link-about">Conoce me</a>
+            <a href="#about-me" class="link-about">Sobre mi</a>
+            <a href="#habilidades" class="link-skills">habilidades</a>
             <a href="#projects" class="link-project">Proyectos</a>
             <a href="#contact" class="link-contact">Contacto</a>
+            <a href="./assets/CV/Cv_english_tech_corregido-v2.pdf" download="cv.pdf" class="btn-descarga">Descargar CV</a>
         </nav>
     </header>
     
@@ -150,11 +175,22 @@
         </section> 
 
         <section id="about-me">
-            <h2>Acerca de mi</h2>
-            <p style="margin-top:20px; max-width:800px; line-height:1.6; opacity:0.9;">
-                Hola! Soy estudiante de Ingeniería en Sistemas Computacionales, interesado en el desarrollo de software, el análisis de datos y el machine learning. Actualmente estoy fortaleciendo mis fundamentos de desarrollo web mientras construyo proyectos prácticos y amplío mis conocimientos de programación.
+            <h2>Sobre mi</h2>
+            <p style="margin-top:20px; max-width:800px; line-height:1.6; opacity:0.9;">Hola, soy Ivan, estudiante de Ingeniería en Sistemas Computacionales (termino en 2028) y vivo en Los Cabos. Busco un puesto junior en desarrollo web o análisis de datos.
+
+Desarrollo sitios responsivos para negocios reales con HTML, CSS y JavaScript, y trabajo con datos en Excel, Power BI y SQL. Vengo de ventas y servicio al cliente, así que entiendo lo que el cliente necesita antes de escribir código. Actualmente aprendo Python.</p>
+        </section>
+        
+        <section id="habilidades">
+            <h2>habilidades</h2>
+            <p>
+                <ul>
+                    <li><span>Web:</span> HTML, CSS, JavaScript, Git, Netlify, React(Basico)</li>
+                    <li><span>Datos:</span> Excel, SQL(consultas, subconsultas y joins)</li>
+                    <li><span>En aprendizaje:</span> Python</li>
+                </ul>
             </p>
-        </section>  
+        </section>
 
         <section id="projects">
             <h2>Proyectos</h2>
@@ -178,7 +214,7 @@
                 <div class="project-card">
                     <img src="./assets/images/portafolio-image.png" alt="Proyecto Web">
                     <h3>Portafolio Web</h3>
-                    <p>Este mismo portafolio desarrollado con HTML y CSS.</p>
+                    <p>Este mismo portafolio desarrollado con HTML y CSS y actualizado constantemente con control de versiones git.</p>
                 </div>
 
             </div>
@@ -198,9 +234,17 @@
             <a href="https://www.facebook.com/share/1M9yfrAUXG/?mibextid=wwXIfr" target="_blank" aria-label="Facebook">
                 <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9v-2.89h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.89h-2.33V21.88C18.34 21.12 22 16.99 22 12Z"/></svg>
             </a>
+
+            <a href="mailto:ivan_velasco.99@icloud.com" target="_blank" aria-label="Email">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 4C2 2.89543 2.89543 2 4 2H20C21.1046 2 22 2.89543 22 4V20C22 21.1046 21.1046 22 20 22H4C2.89543 22 2 21.1046 2 20V4ZM4 4L12 12L20 4H4ZM4 20H20V6.5L12 14.5L4 6.5V20Z"/>
+                </svg>
+            </a>
             
-            <a href="https://www.instagram.com/hunthershadow?dlrf=MWZpM3R2cWVlcW1qcQ%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.68 3.68 0 0 1-.9 1.38 3.68 3.68 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.68 3.68 0 0 1-1.38-.9 3.68 3.68 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 5.77.13 4.9.33 4.14.63a5.9 5.9 0 0 0-2.14 1.39A5.9 5.9 0 0 0 .61 4.14C.31 4.9.11 5.77.05 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.31.8.72 1.47 1.39 2.14.67.67 1.34 1.08 2.14 1.39.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.14-1.39 5.9 5.9 0 0 0 1.39-2.14c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95a6.8 6.8 0 0 0-.56-2.91 5.9 5.9 0 0 0-1.39-2.14A5.9 5.9 0 0 0 19.86.61C19.1.31 18.23.11 16.95.05 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-11.4a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>
+            <a href="https://github.com/ivanvelasco99-sudo" target="_blank" aria-label="GitHub">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 .5C5.65 .5 .5 5.65 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
             </a>
             
             <a href="https://www.linkedin.com/in/velasco-dom%C3%ADnguez-ivan-50ba88371" target="_blank" aria-label="LinkedIn">
