@@ -12,3 +12,8 @@ menu.querySelectorAll('a').forEach(link => {
         btnMenu.setAttribute('aria-expanded', false);
     });
 });
+
+new MutationObserver(() => {
+    btnMenu.textContent = menu.classList.contains('abierto') ? '✖' : '☰';
+
+}).observe(menu, { attributes: true});
