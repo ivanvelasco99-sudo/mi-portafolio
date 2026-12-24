@@ -6,7 +6,11 @@
     <title>Ivan | Ingeneria en Sistemas</title>
     <meta name="description" content="Estudiante de ingeneria en Sistemas interesado en el desarrollo de software, analisis de datos e inteligencia artificial. Conoce mis proyectos, habilidades y formacion tecnologica."</meta>
     <style>
-        *{ box-sizing: border-box; margin: 0; padding: 0; }
+        *{ 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
         html { scroll-behavior: smooth; }
         body{
             font-family: system-ui, sans-serif;
@@ -32,7 +36,22 @@
         .link-about, .link-skills, .link-project, .link-contact{
             text-decoration: none; color: white; opacity: 0.8; transition: 0.2s;
         }
-        .link-about:hover, .link-skills:hover, .link-project:hover, .link-contact:hover{ opacity: 1; }
+        .link-about:hover, .link-skills:hover, .link-project:hover, .link-contact:hover{ 
+            opacity: 1; 
+        }
+
+        #btn-idioma{
+            width: 30px;
+            background-color: #0b57d0;
+            color: lightgray;
+            font-family: sans-serif;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
 
         span{
             font-weight: bold;
@@ -55,8 +74,14 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.3);
             filter: drop-shadow(0 4px 20px rgba(65, 158, 245, 0.922));
         }
-        .hero-text h2{ font-size: 36px; margin-bottom: 10px; }
-        .hero-text p{ opacity: 0.8; font-size: 18px; }
+        .hero-text h2{ 
+            font-size: 36px; 
+            margin-bottom: 10px; 
+        }
+        .hero-text p{ 
+            opacity: 0.8; 
+            font-size: 18px; 
+        }
 
         
         section{ 
@@ -72,7 +97,7 @@
             text-decoration: none;
             border-radius: 6px;
             font-family: sans-serif;
-            font-size: 0.8rem;
+            font-size: 1rem;
         }
 
         .btn-descarga:hover{
@@ -161,6 +186,7 @@
             <h1>Ivan Velasco dev</h1>
         </div>       
         <nav class="nav-links">
+            <button id="btn-idioma">EN</button>
             <a href="#about-me" class="link-about">Sobre mí</a>
             <a href="#habilidades" class="link-skills">Habilidades</a>
             <a href="#projects" class="link-project">Proyectos</a>
@@ -258,5 +284,6 @@ Desarrollo sitios responsivos para negocios reales con HTML, CSS y JavaScript, y
         <p class="copyright">© 2026 Ivan Velasco Dominguez - Todos los derechos reservados</p>
     </div>
 </footer>
+<script src="./js/idioma.js"></script>
 </body>
 </html>
