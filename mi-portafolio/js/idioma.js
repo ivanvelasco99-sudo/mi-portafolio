@@ -29,8 +29,11 @@
     [`${card(2)} h3 + p + p`]: 'HTML / CSS / Netlify / Mobile-First Design',
     [`${card(2)} a`]: 'View live site',
     [`${card(3)} h3`]: 'Web Portfolio',
-    [`${card(3)} h3 + p`]: 'This very portfolio, built with HTML, CSS and JavaScript, and continuously updated using Git version control.',
-
+    [`${card(3)} h3 + p`]: 'This very portfolio, built with HTML, CSS and JavaScript, and continuously updated using Git version control. JavaScript for language switching and a drop-down menu on mobile browser',
+    [`${card(4)} h3`]: 'Legal Portfolio - Erika Dominguez Zapo',
+    [`${card(4)} h3 + p`]: 'Design and development of a responsive website focused on presenting legal services and guidance in the areas of Labor, Family and Civil Law, it features a corporate color palette of navy blue and bronze, and interactive FAQ according, and a direct contact option via WhatsApp.',
+    [`${card(4)} h3 + p + p`]: 'HTML5/CSS3/Responsive Design/Netlify',
+    
     '#contact h3': 'Contact',
     '.footer-content > p:not(.copyright)': "Let's talk about your next project",
     '.copyright': '©️ 2026 Ivan Velasco Dominguez - All rights reserved'
